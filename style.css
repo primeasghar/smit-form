@@ -1,0 +1,41 @@
+body {
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+h1 {
+    color: darkblue;
+    font-weight: bold;
+}
+
+form {
+    background-color: white;
+    width: 450px;
+    color: black;
+}
+
+fieldset {
+    background-color: #eef6ff;
+    border: 1px solid blue;
+}
+
+p {
+    font-weight: bold;
+    color: navy;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 90%;
+    border: 1px solid gray;
+}
+
+input[type="submit"] {
+    background-color: darkblue;
+    color: white;
+    width: 100%;
+    font-weight: bold;
+    border: none;
+}

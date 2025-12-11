@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<center>
+    <h1>Employment Form</h1>
+
+    <form>
+
+        <!-- Personal Information Section -->
+        <fieldset>
+            <h1>Personal Information</h1>
+
+            <p>First Name:</p>
+            <input type="text" id="fname" name="first_name" placeholder="Enter your first name">
+            <br><br>
+
+            <p>Surname:</p>
+            <input type="text" id="sname" name="surname" placeholder="Enter your surname">
+            <br><br>
+
+            <p>Email:</p>
+            <input type="email" id="email" name="email" placeholder="example@mail.com">
+            <br><br>
+
+            <p>Password:</p>
+            <input type="password" id="password" name="password" placeholder="Create a password">
+            <br><br>
+
+            <p>Gender:</p>
+            <select id="gender" name="gender">
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <!-- Area Information Section -->
+        <fieldset>
+            <h1>Area Information</h1>
+
+            <p>Address:</p>
+            <input type="text" id="address" name="address" placeholder="Street, City">
+            <br><br>
+
+            <p>Country:</p>
+            <select id="country" name="country">
+                <option value="">Select Country</option>
+                <option>USA</option>
+                <option>UK</option>
+                <option>Canada</option>
+                <option>India</option>
+                <option>Pakistan</option>
+                <option>Australia</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</center>
+
+</body>
+</html>
